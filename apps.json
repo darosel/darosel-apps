@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "apps": [
     {
       "id": "weekspark",
@@ -64,17 +64,32 @@
     {
       "id": "keyharbor",
       "name": "KeyHarbor",
-      "appStoreName": "KeyHarbor",
+      "appStoreName": "KeyHarbor: Password Vault",
       "title": {
         "en": "KeyHarbor"
       },
       "subtitle": {
-        "en": "Coming soon"
+        "en": "Passwords, cards & receipts",
+        "sv": "Lösenord, kort och kvitton",
+        "fi": "Salasanat, kortit ja kuitit",
+        "nb": "Passord, kort og kvitteringer",
+        "da": "Adgangskoder, kort og kvitteringer",
+        "de": "Passwörter, Karten & Belege",
+        "fr": "Mots de passe, cartes et reçus",
+        "es": "Contraseñas, tarjetas y recibos",
+        "pt": "Senhas, cartões e recibos",
+        "id": "Kata sandi, kartu & struk",
+        "zh": "密码、卡片与收据",
+        "ja": "パスワード・カード・レシート",
+        "ko": "비밀번호, 카드 및 영수증",
+        "hi": "पासवर्ड, कार्ड और रसीदें",
+        "ar": "كلمات المرور والبطاقات والإيصالات",
+        "it": "Password, carte e ricevute"
       },
       "icon": "icons/keyharbor.png",
-      "appStoreId": "",
-      "url": "",
-      "live": false
+      "appStoreId": "6826891740",
+      "url": "https://apps.apple.com/app/id6826891740",
+      "live": true
     }
   ]
 }
