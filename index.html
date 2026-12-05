@@ -12,8 +12,8 @@ header{text-align:center;padding:clamp(10px,2.2vh,24px) 16px clamp(8px,1.4vh,14p
 h1{font-size:clamp(28px,5.6vh,48px);font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(90deg,var(--or2),var(--or) 55%,#e0431d);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1}
 h1 span{font-weight:300;letter-spacing:.14em}
 .tag{color:var(--mut);font-size:clamp(12px,1.9vh,15px);margin-top:6px}
-main{flex:1;min-height:0;height:0;display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:minmax(0,1fr) auto auto auto auto;row-gap:0;gap:clamp(12px,2.4vw,32px);width:min(1400px,100%);margin:0 auto;padding:0 clamp(12px,3vw,24px);min-height:0}
-.app{grid-row:span 5;display:grid!important;grid-template-rows:subgrid;justify-items:center;background:linear-gradient(180deg,#1c130f,var(--card));border:1px solid var(--line);border-radius:22px;display:flex;flex-direction:column;align-items:center;padding:clamp(10px,2vh,18px);min-height:0;gap:clamp(5px,1.1vh,10px)}
+main{flex:1;min-height:0;height:0;display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:minmax(0,1fr) auto auto auto auto auto;row-gap:0;gap:clamp(12px,2.4vw,32px);width:min(1400px,100%);margin:0 auto;padding:0 clamp(12px,3vw,24px);min-height:0}
+.app{grid-row:span 6;display:grid!important;grid-template-rows:subgrid;justify-items:center;background:linear-gradient(180deg,#1c130f,var(--card));border:1px solid var(--line);border-radius:22px;display:flex;flex-direction:column;align-items:center;padding:clamp(10px,2vh,18px);min-height:0;gap:clamp(5px,1.1vh,10px)}
 .shot{flex:1;min-height:0;height:100%;width:100%;display:flex;justify-content:center;overflow:hidden}
 .shot img{height:100%;max-width:100%;object-fit:contain;border-radius:16px}
 h2{font-size:clamp(18px,3vh,24px);font-weight:700}
@@ -24,28 +24,53 @@ li{padding-left:1.3em;text-indent:-1.3em}li::before{content:"✦";color:var(--or
 .app{scroll-margin-top:16px}
 footer{text-align:center;color:var(--mut);font-size:12px;padding:clamp(8px,1.6vh,16px)}
 footer a{color:var(--mut)}
+.vbtn{background:none;border:1.5px solid var(--or);color:var(--or2);font:inherit;font-weight:600;font-size:clamp(12px,1.8vh,14px);padding:clamp(5px,.9vh,8px) 18px;border-radius:12px;cursor:pointer;min-height:36px;line-height:1.2}
+.vbtn:hover,.vbtn:focus-visible{background:rgba(255,138,61,.12);outline:none}
+.vmodal{position:fixed;inset:0;z-index:10;display:none;align-items:center;justify-content:center;background:rgba(8,5,6,.72);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.vmodal.open{display:flex}
+.vbox{position:relative;height:min(88vh,calc(100vh - 120px),calc(88vw * 1920 / 886));aspect-ratio:886/1920;border-radius:28px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.vbox video{display:block;width:100%;height:100%;object-fit:cover}
+.vbar{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--or)}
+.vclose{position:fixed;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(24,17,15,.85);color:var(--tx);font-size:20px;cursor:pointer}
+.vclose:hover,.vclose:focus-visible{border-color:var(--or);color:var(--or2);outline:none}
 @media(max-width:640px){body{height:auto}main{grid-template-columns:1fr;grid-template-rows:none;row-gap:16px}.app{display:flex!important}.shot{height:360px;flex:none}main{height:auto}}
 </style></head><body>
 <header><div class="mark">✦</div><h1>Darosel <span>Apps</span></h1><p class="tag" style="margin-top:2px">Small, calm iPhone apps · no subscriptions · no ads</p></header>
 <main>
  <section class="app" id="weekspark">
   <div class="shot"><img src="img/weekspark.jpg" alt="WeekSpark widget"></div>
+  <button class="vbtn" type="button" data-video="weekspark" aria-label="Watch WeekSpark video">▶ Watch video</button>
   <h2>WeekSpark</h2><p class="one">Weekly planner for everyday life</p>
   <ul><li>Your whole week at a glance</li><li>Notes, checklists and alarms</li><li>Birthdays and anniversaries marked in gold</li><li>Color wheel sorts notes by category, so they’re easy to find</li><li>Shopping lists you check off and share with your family</li><li>Local holidays and weather, in 15 languages</li><li>Home Screen widget: follow your day at a glance</li><li>No account · no data collected</li></ul>
   <a class="btn" href="https://apps.apple.com/app/id6809785269">Download on the App Store</a>
  </section>
  <section class="app" id="dictamen">
   <div class="shot"><img src="img/dictamen.jpg" alt="Dictamen dictation"></div>
+  <button class="vbtn" type="button" data-video="dictamen" aria-label="Watch Dictamen video">▶ Watch video</button>
   <h2>Dictamen</h2><p class="one">Dictation &amp; voice memos</p>
   <ul><li>Live speech to text as you talk</li><li>Spoken punctuation: “comma”, “period”, “new paragraph”. Say “stop recording” to finish hands-free</li><li>Letter view: dictate on a calm, full-screen page</li><li>With Background on, it keeps recording while you use other apps</li><li>Follow along: the text turns orange as it plays</li><li>Color bookmarks to sort recordings</li><li>Titles, search and sorting</li><li>13 languages · private, on your device</li></ul>
   <a class="btn" href="https://apps.apple.com/app/id6821569375">Download on the App Store</a>
  </section>
  <section class="app" id="keyharbor">
   <div class="shot"><img src="img/keyharbor.jpg" alt="KeyHarbor ship's wheel"></div>
+  <button class="vbtn" type="button" data-video="keyharbor" aria-label="Watch KeyHarbor video">▶ Watch video</button>
   <h2>KeyHarbor</h2><p class="one">Passwords, cards &amp; receipts</p>
   <ul><li>A ship’s wheel with up to 26 favorites, one tap to open</li><li>Logins, cards, receipts and notes in one place</li><li>Receipts with photos, plus warranty and right-to-claim tracking</li><li>Face ID, Touch ID or a separate 6-digit PIN</li><li>Security check for weak and reused passwords</li><li>Strong password generator</li><li>Encrypted backup file, no cloud needed</li><li>10 languages · No account · no data collected</li></ul>
   <a class="btn" href="https://apps.apple.com/app/id6826891740">Download on the App Store</a>
  </section>
 </main>
+<div class="vmodal" id="vmodal" role="dialog" aria-modal="true" aria-label="App preview video">
+ <button class="vclose" type="button" aria-label="Close video">✕</button>
+ <div class="vbox"><video muted autoplay loop playsinline preload="none" disablepictureinpicture></video><div class="vbar"></div></div>
+</div>
 <footer>Free for 7 days, then a one-time unlock · Made by Daniel in Sweden</footer>
+<script>
+(()=>{const m=document.getElementById('vmodal'),v=m.querySelector('video'),bar=m.querySelector('.vbar'),x=m.querySelector('.vclose');let last=null,raf=0;
+const tick=()=>{bar.style.width=(v.duration?v.currentTime/v.duration*100:0)+'%';raf=requestAnimationFrame(tick)};
+const open=(a,btn)=>{last=btn;v.poster='videos/'+a+'-poster.jpg';if(!v.src.endsWith('videos/'+a+'.mp4')){v.src='videos/'+a+'.mp4'}v.currentTime=0;bar.style.width='0';m.classList.add('open');document.body.style.overflow='hidden';v.play().catch(()=>{});raf=requestAnimationFrame(tick);x.focus()};
+const close=()=>{if(!m.classList.contains('open'))return;v.pause();v.currentTime=0;cancelAnimationFrame(raf);bar.style.width='0';m.classList.remove('open');document.body.style.overflow='';last&&last.focus()};
+document.querySelectorAll('.vbtn').forEach(b=>b.addEventListener('click',()=>open(b.dataset.video,b)));
+x.addEventListener('click',close);m.addEventListener('click',e=>{if(!e.target.closest('.vbox'))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});})();
+</script>
 </body></html>
