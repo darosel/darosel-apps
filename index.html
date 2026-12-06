@@ -12,8 +12,8 @@ header{text-align:center;padding:clamp(10px,2.2vh,24px) 16px clamp(8px,1.4vh,14p
 h1{font-size:clamp(28px,5.6vh,48px);font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(90deg,var(--or2),var(--or) 55%,#e0431d);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1}
 h1 span{font-weight:300;letter-spacing:.14em}
 .tag{color:var(--mut);font-size:clamp(12px,1.9vh,15px);margin-top:6px}
-main{flex:1;min-height:0;height:0;display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:minmax(0,1fr) auto auto auto auto auto auto auto;row-gap:0;gap:clamp(12px,2.4vw,32px);width:min(1400px,100%);margin:0 auto;padding:0 clamp(12px,3vw,24px);min-height:0}
-.app{grid-row:span 8;display:grid!important;grid-template-rows:subgrid;justify-items:center;background:linear-gradient(180deg,#1c130f,var(--card));border:1px solid var(--line);border-radius:22px;display:flex;flex-direction:column;align-items:center;padding:clamp(10px,2vh,18px);min-height:0;gap:clamp(5px,1.1vh,10px)}
+main{flex:1;min-height:0;height:0;display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:minmax(0,1fr) auto auto auto auto auto auto auto auto;row-gap:0;gap:clamp(12px,2.4vw,32px);width:min(1400px,100%);margin:0 auto;padding:0 clamp(12px,3vw,24px);min-height:0}
+.app{grid-row:span 9;display:grid!important;grid-template-rows:subgrid;justify-items:center;background:linear-gradient(180deg,#1c130f,var(--card));border:1px solid var(--line);border-radius:22px;display:flex;flex-direction:column;align-items:center;padding:clamp(10px,2vh,18px);min-height:0;gap:clamp(5px,1.1vh,10px)}
 .shot{flex:1;min-height:0;height:100%;width:100%;display:flex;justify-content:center;overflow:hidden}
 .shot img{height:100%;max-width:100%;object-fit:contain;border-radius:16px}
 h2{font-size:clamp(18px,3vh,24px);font-weight:700}
@@ -29,6 +29,8 @@ li{padding-left:1.3em;text-indent:-1.3em}li::before{content:"✦";color:var(--or
 .store .fb{display:none}
 .store.nobadge img{display:none}.store.nobadge{line-height:normal;width:100%}.store.nobadge .fb{display:block}
 .store:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.more{color:var(--mut);font-size:clamp(11.5px,1.7vh,13.5px);text-decoration:none;padding:2px 6px;border-radius:6px}
+.more:hover,.more:focus-visible{color:var(--or2);text-decoration:underline;outline:none}
 .lang{position:absolute;top:10px;right:12px;display:flex;align-items:center;gap:2px;font-size:12px;color:var(--mut);z-index:5}
 .lang button{background:none;border:0;color:var(--mut);font:inherit;font-weight:600;letter-spacing:.06em;padding:8px 6px;cursor:pointer;opacity:.75}
 .lang button[aria-pressed="true"]{color:var(--or2);opacity:1}
@@ -57,6 +59,7 @@ footer a{color:var(--mut)}
   <ul data-list="weekspark"><li>Your whole week at a glance</li><li>Notes, checklists and alarms</li><li>Birthdays and anniversaries marked in gold</li><li>Color wheel sorts notes by category, so they’re easy to find</li><li>Shopping lists you check off and share with your family</li><li>Local holidays and weather, in 15 languages</li><li>Home Screen widget: follow your day at a glance</li><li>No account · no data collected</li></ul>
   <p class="price" data-t="weekspark.price">Free for 7 days, then a one-time unlock</p>
   <a class="store nobadge" href="https://apps.apple.com/app/id6809785269"><img class="badge" alt="Download on the App Store" data-t-alt="badge" height="40"><span class="btn fb" data-t="badge">Download on the App Store</span></a>
+  <a class="more" href="https://darosel.github.io/weekspark-legal/marketing.html" data-href-en="https://darosel.github.io/weekspark-legal/marketing.html" data-href-sv="https://darosel.github.io/weekspark-legal/marketing.html" data-t="more">Learn more →</a>
  </section>
  <section class="app" id="dictamen">
   <div class="shot"><img data-t-alt="dictamen.alt" src="img/dictamen.jpg" alt="Dictamen dictation"></div>
@@ -66,6 +69,7 @@ footer a{color:var(--mut)}
   <ul data-list="dictamen"><li>Live speech to text as you talk</li><li>Spoken punctuation: “comma”, “period”, “new paragraph”. Say “stop recording” to finish hands-free</li><li>Letter view: dictate on a calm, full-screen page</li><li>With Background on, it keeps recording while you use other apps</li><li>Follow along: the text turns orange as it plays</li><li>Color bookmarks to sort recordings</li><li>Titles, search and sorting</li><li>13 languages · private, on your device</li></ul>
   <p class="price" data-t="dictamen.price">Free for 7 days, then a one-time unlock</p>
   <a class="store nobadge" href="https://apps.apple.com/app/id6821569375"><img class="badge" alt="Download on the App Store" data-t-alt="badge" height="40"><span class="btn fb" data-t="badge">Download on the App Store</span></a>
+  <a class="more" href="https://darosel.github.io/dictamen-legal/marketing-en.html" data-href-en="https://darosel.github.io/dictamen-legal/marketing-en.html" data-href-sv="https://darosel.github.io/dictamen-legal/marketing.html" data-t="more">Learn more →</a>
  </section>
  <section class="app" id="keyharbor">
   <div class="shot"><img data-t-alt="keyharbor.alt" src="img/keyharbor.jpg" alt="KeyHarbor ship's wheel"></div>
@@ -75,6 +79,7 @@ footer a{color:var(--mut)}
   <ul data-list="keyharbor"><li>A ship’s wheel with up to 26 favorites, one tap to open</li><li>Logins, cards, receipts and notes in one place</li><li>Receipts with photos, plus warranty and right-to-claim tracking</li><li>Face ID, Touch ID or a separate 6-digit PIN</li><li>Security check for weak and reused passwords</li><li>Strong password generator</li><li>Encrypted backup file, no cloud needed</li><li>10 languages · No account · no data collected</li></ul>
   <p class="price" data-t="keyharbor.price">Free for 7 days, then a one-time unlock</p>
   <a class="store nobadge" href="https://apps.apple.com/app/id6826891740"><img class="badge" alt="Download on the App Store" data-t-alt="badge" height="40"><span class="btn fb" data-t="badge">Download on the App Store</span></a>
+  <a class="more" href="https://darosel.github.io/keyharbor/" data-href-en="https://darosel.github.io/keyharbor/" data-href-sv="https://darosel.github.io/keyharbor/sv/" data-t="more">Learn more →</a>
  </section>
 </main>
 <div class="vmodal" id="vmodal" role="dialog" aria-modal="true" aria-label="App preview video" data-t-aria="dialog">
@@ -85,7 +90,7 @@ footer a{color:var(--mut)}
 <script>
 (()=>{const SV={
 tag:"Små, lugna iPhone-appar · ingen prenumeration · ingen reklam",
-video:"▶ Se video",dialog:"Förhandsvideo för appen",close:"Stäng video",badge:"Hämta i App Store",
+video:"▶ Se video",more:"Läs mer →",dialog:"Förhandsvideo för appen",close:"Stäng video",badge:"Hämta i App Store",
 footer:"Gjord av Daniel i Sverige",
 "weekspark.alt":"WeekSparks widget","weekspark.va":"Se video om WeekSpark","weekspark.one":"Veckokalender för familjen",
 "weekspark.desc":"Planera veckan med anteckningar, larm, upprepningar, delbara checklistor, färgkategorier och viktiga datum som födelsedagar. Med widget på hemskärmen och 15 språk med lokala helgdagar.",
@@ -113,6 +118,7 @@ const apply=l=>{const sv=l==='sv';
  document.querySelectorAll('[data-t-alt]').forEach(e=>{const k=e.dataset.tAlt;e.alt=sv&&SV[k]||ENALT[k]});
  document.querySelectorAll('[data-list]').forEach(u=>{const a=(sv?SVL:ENL)[u.dataset.list];[...u.children].forEach((li,i)=>{li.textContent=a[i]})});
  document.querySelectorAll('img.badge').forEach(i=>{const src=BADGE+(sv?'sv-se':'en-us');if(i.src!==src){i.parentNode.classList.add('nobadge');i.onload=()=>{if(i.src===src)i.parentNode.classList.remove('nobadge')};i.onerror=()=>i.parentNode.classList.add('nobadge');i.src=src}});
+ document.querySelectorAll('a.more').forEach(a=>{a.href=sv?a.dataset.hrefSv:a.dataset.hrefEn});
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)));
  document.querySelector('.lang').setAttribute('aria-label',sv?'Språk':'Language')};
 const norm=v=>v==='sv'||v==='en'?v:null;
