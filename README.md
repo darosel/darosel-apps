@@ -43,3 +43,10 @@ Keep `schema` at 1 unless the format changes in a way older apps can't read; app
 saved in localStorage `lang`, shared by all pages on darosel.github.io. English is the text in the page itself; the other
 languages are in `T` (texts) and `TL` (lists). Apple's badges per language are in `img/badges/`. Each app's App Store link
 is on its `a.store` element.
+
+## Domain
+
+`CNAME` puts this repo on https://daroselapps.com. https://darosel.github.io/darosel-apps/… redirects there with the same path.
+The other pages (CarSeek, WeekSpark, KeyHarbor, Dictamen) stay on darosel.github.io, so links to them must be absolute.
+Do not put the domain on the repo darosel.github.io: CarSeek's universal links need apple-app-site-association there
+without a redirect.

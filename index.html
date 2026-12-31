@@ -365,7 +365,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape')close()});addEventListener('r
 const tick=()=>{bar.style.width=(v.duration?v.currentTime/v.duration*100:0)+'%';raf=requestAnimationFrame(tick)};
 // CarSeeks video finns per språk i repot darosel.github.io; de andra apparnas ligger i videos/
 const LANGS=['sv','fi','nb','da','en'];
-const files=a=>{if(a!=='carseek')return['videos/'+a+'.mp4','videos/'+a+'-poster.jpg'];const h=document.documentElement.lang,l=LANGS.includes(h)?h:'en';return['/carseek/media/preview-'+l+'.mp4','/carseek/media/poster-'+l+'.jpg']};
+const files=a=>{if(a!=='carseek')return['videos/'+a+'.mp4','videos/'+a+'-poster.jpg'];const h=document.documentElement.lang,l=LANGS.includes(h)?h:'en';const m='https://darosel.github.io/carseek/media/';return[m+'preview-'+l+'.mp4',m+'poster-'+l+'.jpg']};
 const open=(a,btn)=>{last=btn;const[src,poster]=files(a);v.poster=poster;if(!v.src.endsWith(src)){v.src=src}v.currentTime=0;bar.style.width='0';m.classList.add('open');document.body.style.overflow='hidden';v.play().catch(()=>{});raf=requestAnimationFrame(tick);x.focus()};
 const close=()=>{if(!m.classList.contains('open'))return;v.pause();v.currentTime=0;cancelAnimationFrame(raf);bar.style.width='0';m.classList.remove('open');document.body.style.overflow='';last&&last.focus()};
 document.querySelectorAll('.vbtn').forEach(b=>b.addEventListener('click',()=>open(b.dataset.video,b)));
