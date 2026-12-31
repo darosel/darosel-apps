@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-31",
   "apps": [
     {
       "id": "weekspark",
@@ -89,6 +89,36 @@
       "icon": "icons/keyharbor.png",
       "appStoreId": "6826891740",
       "url": "https://apps.apple.com/app/id6826891740",
+      "live": true
+    },
+    {
+      "id": "carseek",
+      "name": "CarSeek",
+      "appStoreName": "CarSeek: Parked Car Finder",
+      "title": {
+        "en": "CarSeek"
+      },
+      "subtitle": {
+        "en": "Find your car, skip the fines",
+        "sv": "Hitta bilen, slipp p-böter",
+        "fi": "Löydä auto, unohda sakot",
+        "nb": "Finn bilen, slipp p-bøter",
+        "da": "Find bilen, undgå p-bøder",
+        "de": "Auto finden, Strafzettel vermeiden",
+        "fr": "Retrouvez votre voiture, évitez les amendes",
+        "es": "Encuentra tu coche, evita multas",
+        "pt": "Encontre o carro, evite multas",
+        "id": "Temukan mobil, hindari tilang",
+        "zh": "找到爱车，避免罚单",
+        "ja": "車を見つけて、駐車違反を防ぐ",
+        "ko": "차를 찾고 주차 위반을 피하세요",
+        "hi": "अपनी कार खोजें, चालान से बचें",
+        "ar": "اعثر على سيارتك وتجنّب المخالفات",
+        "it": "Trova l’auto, evita le multe"
+      },
+      "icon": "icons/carseek.png",
+      "appStoreId": "6844194340",
+      "url": "https://apps.apple.com/se/app/carseek-hitta-bilen-p-skiva/id6844194340",
       "live": true
     }
   ]

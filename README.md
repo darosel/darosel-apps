@@ -36,3 +36,10 @@ Language codes: en, sv, fi, nb, da, de, fr, es, pt, id, zh, ja, ko, hi, ar.
    built-in copy of the list for when there is no network).
 
 Keep `schema` at 1 unless the format changes in a way older apps can't read; apps ignore unknown fields.
+
+## Web page
+
+`index.html` is in five languages (sv, fi, nb, da, en): the browser's language, or the visitor's own choice. The choice is
+saved in localStorage `lang`, shared by all pages on darosel.github.io. English is the text in the page itself; the other
+languages are in `T` (texts) and `TL` (lists). Apple's badges per language are in `img/badges/`. Each app's App Store link
+is on its `a.store` element.
