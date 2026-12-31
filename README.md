@@ -50,3 +50,6 @@ is on its `a.store` element.
 The other pages (CarSeek, WeekSpark, KeyHarbor, Dictamen) stay on darosel.github.io, so links to them must be absolute.
 Do not put the domain on the repo darosel.github.io: CarSeek's universal links need apple-app-site-association there
 without a redirect.
+
+Short addresses: `carseek/`, `weekspark/`, `dictamen/` and `keyharbor/` only redirect to each app's page on darosel.github.io
+and keep the language.
