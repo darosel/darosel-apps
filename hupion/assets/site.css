@@ -1,0 +1,89 @@
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(fonts/fredoka-600.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(fonts/figtree-400.woff2) format('woff2')}
+@font-face{font-family:Figtree;font-weight:700;font-display:swap;src:url(fonts/figtree-700.woff2) format('woff2')}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#2A2D33;color:#F4F1E8;font-family:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+/* Topplist och språkknapp: samma på alla appars sidor */
+.topbar { position:sticky; top:0; z-index:5; display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:rgba(31,33,38,.78); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid rgba(255,255,255,.06); font-size:14px; line-height:normal; }
+.topbar .home { text-decoration:none; color:#DEDFDD; }
+.topbar .home:hover { color:#FFC64D; }
+.lang { display:inline-flex; border:1px solid rgba(255,198,77,.45); border-radius:999px; overflow:hidden; }
+.lang button { background:none; border:0; padding:5px 12px; font:inherit; font-weight:700; font-size:13px; letter-spacing:.04em; color:#DEDFDD; cursor:pointer; }
+.lang button[aria-pressed="true"] { background:rgba(255,198,77,.18); color:#FFC64D; }
+.lang button:focus-visible { outline:2px solid #FFC64D; outline-offset:-2px; }
+@media (max-width:400px) { .topbar { padding:12px 14px; } .lang button { padding:5px 8px; } }
+.brand{max-width:720px;margin:0 auto;padding:24px 24px 0}
+.brand a{display:inline-block;line-height:0;border-radius:8px}
+.brand img{width:160px;height:auto}
+h1{font-size:clamp(26px,5vw,40px);margin:8px 0 10px;letter-spacing:-.5px}
+.lead{color:#BCC2CA;font-size:17px;line-height:1.5;margin:0 auto 26px;max-width:520px}
+a{color:#FFC64D}a:hover{color:#FFE08A}
+.doc{max-width:720px;margin:0 auto;padding:28px 24px 40px;line-height:1.6}
+.doc h1{font-size:clamp(26px,5vw,34px);margin:8px 0 6px}
+.doc .updated{color:#BCC2CA;font-size:14px;margin:0 0 22px}
+.doc .intro{font-size:17px;color:#DEDFDD}
+.doc h2{font-size:18px;margin:26px 0 6px}
+.doc p,.doc li{color:#DEDFDD;font-size:16px}
+.doc ul{padding-left:1.2em}
+.doc details{background:#2A2D33;border:1px solid #3A3E46;border-radius:16px;margin:10px 0;padding:0 18px}
+.doc summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.doc summary::-webkit-details-marker{display:none}
+.doc summary::after{content:"+";color:#FFC64D;font-weight:700}
+.doc details[open] summary::after{content:"\2212"}
+.doc details>div{padding:0 0 14px}
+.doc details p,.doc details li{margin:0 0 8px}
+.contact{margin-top:28px;padding:20px;border-radius:18px;background:#1B1D21;border:1px solid #3A3E46}
+.contact h2{margin-top:0}
+.contact a.mail{display:inline-block;margin-top:6px;font-weight:700;font-size:17px}
+footer{max-width:760px;margin:0 auto;padding:18px 24px 40px;border-top:1px solid #3A3E46;color:#BCC2CA;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center}
+footer a{color:#BCC2CA}footer a:hover{color:#F4F1E8}
+.doc .updated.note{margin-bottom:4px}
+/* Borstad antracit, som i appen */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:repeating-linear-gradient(90deg,rgba(255,255,255,.022) 0 1px,rgba(0,0,0,.03) 1px 3px),linear-gradient(160deg,#464B53 0%,#2A2D33 45%,#17191D 100%)}
+h1,h2,.doc summary{font-family:Fredoka,Figtree,system-ui,sans-serif;font-weight:600;letter-spacing:0}
+.logo{max-width:640px;margin:0 auto;padding:36px 20px 0}
+.logo svg{display:block;width:100%;height:auto;overflow:visible}
+#hjulyta{-webkit-tap-highlight-color:transparent}
+#hjul{transform-box:fill-box;transform-origin:center;transition:transform 1.6s cubic-bezier(.1,.7,.15,1)}
+/* Startsidan */
+.start .intro{max-width:1040px;margin:0 auto;padding:36px 24px 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;text-align:center}
+.start .intro .text{min-width:0}
+.start .intro h1{font-size:clamp(26px,3.6vw,36px);line-height:1.2;margin:8px 0 26px}
+.soon{display:inline-block;font-weight:700;font-size:16px;line-height:1.4;color:#FFC64D;background:rgba(255,198,77,.08);border:1px solid rgba(255,198,77,.45);border-radius:999px;padding:13px 24px;margin:0}
+.store{display:inline-block;line-height:0;border-radius:10px}
+.store img{height:54px;width:auto;display:block}
+.phone{justify-self:center;width:300px;max-width:100%;border-radius:46px;padding:10px;background:#15171B;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(255,198,77,.12)}
+.phone img{display:block;width:100%;height:auto;aspect-ratio:390/844;object-fit:cover;border-radius:36px;background:#1F2126}
+/* Bilderna under varandra, som .step hos WeekSpark och Dictamen */
+.steps{max-width:1040px;margin:0 auto;padding:40px 24px 24px}
+.step{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:44px 0}
+.step+.step{border-top:1px solid rgba(255,255,255,.05)}
+.step>img{justify-self:center;display:block;width:100%;max-width:300px;height:auto;aspect-ratio:390/844;border-radius:34px;background:#1B1D21;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.step>div{min-width:0}
+.step.flip>img{order:2}
+.step .num{color:#FFC64D;font-weight:700;font-size:13px;letter-spacing:.12em;margin-bottom:10px}
+.f-bradspel .num{color:#62BD8C}.f-aktivitet .num{color:#7FC4DC}.f-film .num{color:#E8654C}.f-spel .num{color:#B094E8}
+.step h2{font-size:30px;line-height:1.2;margin:0;text-wrap:balance}
+.step p{font-size:15px;line-height:1.6;color:#BCC2CA;margin:14px 0 0;max-width:420px}
+.facts{max-width:760px;margin:0 auto;padding:0 24px 44px;text-align:center}
+.facts .price{padding:24px 20px;border-radius:20px;background:rgba(255,198,77,.08);border:1px solid rgba(255,198,77,.35)}
+.facts .price h2{font-size:24px;margin:0 0 6px}
+.facts .price p{margin:0;font-size:17px;line-height:1.5}
+.namnet{padding:36px 0 10px}
+.namnet h2{font-size:28px;margin:0 0 8px;color:#FFC64D}
+.namnet p{font-size:18px;line-height:1.5;margin:0 auto;max-width:480px;text-wrap:balance}
+.facts .avail{margin:18px 0 0;color:#BCC2CA;font-size:15px;line-height:1.5}
+.facts .kallor{font-size:13px}
+.start footer a{text-decoration:none}
+.start a:focus-visible,.start button:focus-visible{outline:2px solid #FFC64D;outline-offset:2px}
+@media (max-width:760px){
+  .start .intro{grid-template-columns:minmax(0,1fr);gap:36px;padding:32px 24px 16px}
+  .phone{width:270px;border-radius:42px}.phone img{border-radius:32px}
+  .step{grid-template-columns:minmax(0,1fr);gap:24px;padding:36px 0;text-align:center}
+  .step.flip>img{order:0}
+  .step>img{max-width:250px}
+  .step h2{font-size:25px}
+  .step p{margin:12px auto 0}
+}
